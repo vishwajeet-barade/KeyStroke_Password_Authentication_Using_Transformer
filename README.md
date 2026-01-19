@@ -49,16 +49,29 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Training the Model
-
-```bash
-python main.py
-```
 
 ### Preprocessing Data
 
 ```bash
 python preprocess.py
+```
+
+### Training the Model
+
+```bash
+python keystroke_siamese_transformer.py
+```
+
+### Convert Checkpoints 
+
+```bash
+python convert_checkpoint.py
+```
+
+### Run Twinker_Gui
+
+```bash
+python main.py
 ```
 
 ## Requirements
@@ -77,16 +90,7 @@ The system uses a Siamese Transformer network that:
 
 ## Dataset
 
+Raw Dataset: https://figshare.com/articles/dataset/Public_Keystroke_Dynamics_Integration_Dataset/14066456
+
 The project includes keystroke session data from multiple users, stored in JSON format in the `data/sessions/` directory.
 
-## License
-
-[Add your license here]
-
-## Contributors
-
-[Add your name and contributors here]
-
-## Acknowledgments
-
-This project was developed as part of EDAI TY SEM1 coursework.
