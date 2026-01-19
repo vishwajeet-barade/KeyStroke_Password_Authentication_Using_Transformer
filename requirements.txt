@@ -1,0 +1,26 @@
+# Core scientific stack
+numpy
+pandas
+scikit-learn
+
+# Deep learning
+torch
+torchvision
+torchaudio
+
+# Training utilities
+tqdm
+
+# For preprocessing / JSON handling
+pyyaml
+
+# Notebook support (optional, if you run .ipynb)
+jupyter
+notebook
+
+# Visualization (optional, for debugging/EDA)
+matplotlib
+seaborn
+
+#Backend
+flask
