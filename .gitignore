@@ -33,11 +33,13 @@ ENV/
 *.swo
 *~
 
-# Model checkpoints (optional - uncomment if you want to exclude)
-checkpoints/
+# Model checkpoints - exclude all except gui_model_clean.pth
+checkpoints/*
+!checkpoints/gui_model_clean.pth
 
-# Data files (optional - uncomment if data is large or sensitive)
-# data/
+# Data files - exclude sessions and raw data, keep only specific files
+data/raw/
+data/user_templates_advanced.npy
 
 # OS
 .DS_Store
