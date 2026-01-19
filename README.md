@@ -6,6 +6,11 @@ A deep learning-based keystroke authentication system using Siamese Transformer 
 
 This project implements a keystroke dynamics authentication system that can verify users based on their unique typing patterns. It uses a Siamese Transformer neural network to learn and compare keystroke patterns.
 
+<img width="1113" height="945" alt="Screenshot 2026-01-19 194225" src="https://github.com/user-attachments/assets/fa402dd4-f7b9-45d6-b490-d1d4a710c44c" />
+
+<img width="1124" height="945" alt="Screenshot 2026-01-19 194245" src="https://github.com/user-attachments/assets/96dc7fd3-a833-42b2-b11e-59da65e2e367" />
+
+
 ## Features
 
 - **Siamese Transformer Architecture**: Advanced neural network for learning keystroke patterns
@@ -93,4 +98,5 @@ The system uses a Siamese Transformer network that:
 Raw Dataset: https://figshare.com/articles/dataset/Public_Keystroke_Dynamics_Integration_Dataset/14066456
 
 The project includes keystroke session data from multiple users, stored in JSON format in the `data/sessions/` directory.
+
 
